@@ -1,0 +1,628 @@
+Source,Destination,Protocol,Port,Purpose,CheckResult,Status
+OSI-DAC-1,OSI-DAC-1,TCP,3522,scada_objserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,3523,scada_objserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,TCP,3524,scada_objserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,TCP,3525,scada_objserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,3540,objserver (failovermon),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-1,TCP,8000,alarm_server,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,8000,alarm_server,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,TCP,8000,alarm_server,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,TCP,8000,alarm_server,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-1,TCP,8001,scada_server,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,8001,scada_server,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,TCP,8001,scada_server,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,TCP,8001,scada_server,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-1,TCP,8002,osi_usermon,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,8002,osi_usermon,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,TCP,8002,osi_usermon,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,TCP,8002,osi_usermon,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-1,TCP,16000,osii_control_adaptor,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,16000,osii_control_adaptor,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,TCP,16000,osii_control_adaptor,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,TCP,16000,osii_control_adaptor,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,3610,sraidserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-1,TCP,3610,sraidserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-DAC-1,TCP,3631,sraidserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-DAC-1,TCP,3631,sraidserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-DAC-1,TCP,3641,sraidserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-DAC-1,TCP,3641,sraidserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-DAC-1,TCP,8003,osi_agent (MCC/PROD),ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,DAC1,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+BDAC2,DAC1,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+DAC1,BDAC1,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+DAC1,BDAC2,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+OSI-DAC-1,OSI-DAC-1,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA2,OSI-DAC-1,TCP,8004,osi_agent ( BCC/PROD),TPCBCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA1,OSI-DAC-1,TCP,8004,osi_agent ( BCC/PROD),TPCBCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA2,OSI-DAC-1,TCP,8005,osi_agent ( XFER/PROD),TPCBCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA1,OSI-DAC-1,TCP,8005,osi_agent ( XFER/PROD),TPCBCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB2,OSI-DAC-1,TCP,8006,osi_agent ( VOYSYNC/PROD),TPCMCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB1,OSI-DAC-1,TCP,8006,osi_agent ( VOYSYNC/PROD),TPCMCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB2,OSI-DAC-1,TCP,8007,osi_agent ( CORP/PROD),TPCMCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB1,OSI-DAC-1,TCP,8007,osi_agent ( CORP/PROD),TPCMCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-DAC-1,UDP,123,NTP,ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,OSI-DAC-1,UDP,123,NTP,FAIL,BLOCKED
+BDAC2,OSI-DAC-1,UDP,123,NTP,FAIL,BLOCKED
+ALL MCC WKS,OSI-DAC-1,UDP,123,NTP,ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-1,UDP,123,NTP,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-1,UDP,123,NTP,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-1,UDP,123,NTP,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-1,UDP,123,NTP,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-DAC-1,UDP,161,snmp,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,3522,scada_objserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,3523,scada_objserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,TCP,3524,scada_objserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,TCP,3525,scada_objserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,3540,objserver (failovermon),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,8000,alarm_server,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,8000,alarm_server,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,TCP,8000,alarm_server,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,TCP,8000,alarm_server,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,8001,scada_server,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,8001,scada_server,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,TCP,8001,scada_server,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,TCP,8001,scada_server,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,8002,osi_usermon,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,8002,osi_usermon,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,TCP,8002,osi_usermon,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,TCP,8002,osi_usermon,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,16000,osii_control_adaptor,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,16000,osii_control_adaptor,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,TCP,16000,osii_control_adaptor,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,TCP,16000,osii_control_adaptor,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,3610,sraidserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,TCP,3610,sraidserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-DAC-2,TCP,3631,sraidserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-DAC-2,TCP,3631,sraidserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-DAC-2,TCP,3641,sraidserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-DAC-2,TCP,3641,sraidserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-DAC-2,TCP,8003,osi_agent (MCC/PROD),ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,DAC2,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+BDAC2,DAC2,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+DAC2,BDAC1,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+DAC2,BDAC2,TCP,8003,osi_agent (MCC/PROD),PASS,OPEN
+OSI-DAC-1,OSI-DAC-2,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA2,OSI-DAC-2,TCP,8004,osi_agent ( BCC/PROD),TPCBCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA1,OSI-DAC-2,TCP,8004,osi_agent ( BCC/PROD),TPCBCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA2,OSI-DAC-2,TCP,8005,osi_agent ( XFER/PROD),TPCBCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCSCADA1,OSI-DAC-2,TCP,8005,osi_agent ( XFER/PROD),TPCBCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB2,OSI-DAC-2,TCP,8006,osi_agent ( VOYSYNC/PROD),TPCMCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB1,OSI-DAC-2,TCP,8006,osi_agent ( VOYSYNC/PROD),TPCMCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB2,OSI-DAC-2,TCP,8007,osi_agent ( CORP/PROD),TPCMCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB1,OSI-DAC-2,TCP,8007,osi_agent ( CORP/PROD),TPCMCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-DAC-2,UDP,123,NTP,ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,OSI-DAC-2,UDP,123,NTP,FAIL,BLOCKED
+BDAC2,OSI-DAC-2,UDP,123,NTP,FAIL,BLOCKED
+ALL MCC WKS,OSI-DAC-2,UDP,123,NTP,ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-DAC-2,UDP,123,NTP,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-DAC-2,UDP,123,NTP,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-DAC-2,UDP,123,NTP,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-DAC-2,UDP,123,NTP,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-DAC-2,UDP,161,snmp,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-1,TCP,3522,objserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-1,TCP,3523,objserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-1,TCP,3524,objserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,3525,objserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,3543,objserver (failovermon),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,3611,sraidserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-1,TCP,3611,sraidserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,3631,sraidserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,3631,sraidserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-1,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-1,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-HIST-1,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-HIST-1,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,UDP,161,snmp,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-1,UDP,161,snmp,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-1,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-1,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,9042,hsh_server,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-1,TCP,9042,hsh_server,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST2,OSI-HIST-1,TCP,7000,Cassandra Gossip,OSI-BHIST2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,7000,Cassandra Gossip,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,7000,Cassandra Gossip,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-1,TCP,7000,Cassandra Gossip,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-HIST-1,TCP,11001,Hive ODBC,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-HIST-1,TCP,11001,Hive ODBC,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-1,TCP,27011,mongod (local),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-1,TCP,27011,mongod (local),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,27012,mongod (global),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,27012,mongod (global),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,27030,mongod (HSHmongo),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,27030,mongod (HSHmongo),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,27020,mongod(EpilogPro),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,27020,mongod(EpilogPro),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,27090,mongod(ReportStudio),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,27090,mongod(ReportStudio),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-1,TCP,27091,mongod(ReportStudioFS),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-1,TCP,27091,mongod(ReportStudioFS),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-HIST-1,TCP,443,nginx,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-HIST-1,TCP,443,nginx,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-2,TCP,3522,objserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-2,TCP,3523,objserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,3524,objserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,3525,objserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,3543,objserver (failovermon),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-2,TCP,3611,sraidserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-2,TCP,3611,sraidserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,3631,sraidserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,3631,sraidserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,8003,osi_agent (MCC/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-2,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-2,TCP,8003,osi_agent (MCC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-HIST-2,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-HIST-2,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,UDP,161,snmp,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,UDP,161,snmp,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-HIST-2,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-HIST-2,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-2,TCP,9042,hsh_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-2,TCP,9042,hsh_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST2,OSI-HIST-2,TCP,7000,Cassandra Gossip,OSI-BHIST2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-2,TCP,7000,Cassandra Gossip,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,7000,Cassandra Gossip,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,7000,Cassandra Gossip,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-HIST-2,TCP,11001,Hive ODBC,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-HIST-2,TCP,11001,Hive ODBC,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-HIST-2,TCP,27011,mongod (local),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-HIST-2,TCP,27011,mongod (local),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,27012,mongod (global),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,27012,mongod (global),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,27030,mongod (HSHmongo),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,27030,mongod (HSHmongo),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,27020,mongod(EpilogPro),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,27020,mongod(EpilogPro),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,27090,mongod(ReportStudio),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,27090,mongod(ReportStudio),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-HIST-2,TCP,27091,mongod(ReportStudioFS),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-HIST-2,TCP,27091,mongod(ReportStudioFS),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-HIST-2,TCP,443,nginx,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-HIST-2,TCP,443,nginx,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-1,TCP,3522,scada_objserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,3523,scada_objserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-1,TCP,3524,scada_objserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-1,TCP,3525,scada_objserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,3540,objserver (failovermon),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-1,TCP,8000,alarm_server,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,8000,alarm_server,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-1,TCP,8000,alarm_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-1,TCP,8000,alarm_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-1,TCP,8001,scada_server,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,8001,scada_server,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-1,TCP,8001,scada_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-1,TCP,8001,scada_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-1,TCP,8002,osi_usermon,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,8002,osi_usermon,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-1,TCP,8002,osi_usermon,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-1,TCP,8002,osi_usermon,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-1,TCP,16000,osii_control_adaptor,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,16000,osii_control_adaptor,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-1,TCP,16000,osii_control_adaptor,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-1,TCP,16000,osii_control_adaptor,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-1,TCP,3610,sraidserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-1,TCP,3610,sraidserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BDAC-1,TCP,3631,sraidserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BDAC-1,TCP,3631,sraidserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BDAC-1,TCP,3641,sraidserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BDAC-1,TCP,3641,sraidserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA2,OSI-BDAC-1,TCP,8003,osi_agent (MCC/PROD),TPCMCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA1,OSI-BDAC-1,TCP,8003,osi_agent (MCC/PROD),TPCMCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),FAIL,BLOCKED
+BDAC2,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),FAIL,BLOCKED
+ALL MCC WKS,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BDAC-1,TCP,8004,osi_agent ( BCC/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA2,OSI-BDAC-1,TCP,8005,osi_agent ( XFER/PROD),TPCMCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA1,OSI-BDAC-1,TCP,8005,osi_agent ( XFER/PROD),TPCMCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCWEB2,OSI-BDAC-1,TCP,8006,osi_agent ( BVOYSYNC/PROD),TPCBCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCWEB1,OSI-BDAC-1,TCP,8006,osi_agent ( BVOYSYNC/PROD),TPCBCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB2,OSI-BDAC-1,TCP,8008,osi_agent ( BCORP/PROD),TPCMCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB1,OSI-BDAC-1,TCP,8008,osi_agent ( BCORP/PROD),TPCMCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-BDAC-1,UDP,123,NTP,ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,OSI-BDAC-1,UDP,123,NTP,FAIL,BLOCKED
+BDAC2,OSI-BDAC-1,UDP,123,NTP,FAIL,BLOCKED
+ALL MCC WKS,OSI-BDAC-1,UDP,123,NTP,ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BDAC-1,UDP,123,NTP,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BDAC-1,UDP,123,NTP,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BDAC-1,UDP,123,NTP,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BDAC-1,UDP,123,NTP,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-BDAC-1,UDP,161,snmp,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,3522,scada_objserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-2,TCP,3523,scada_objserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-2,TCP,3524,scada_objserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-2,TCP,3525,scada_objserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,3540,objserver (failovermon),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,8000,alarm_server,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-2,TCP,8000,alarm_server,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-2,TCP,8000,alarm_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-2,TCP,8000,alarm_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,8001,scada_server,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-2,TCP,8001,scada_server,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-2,TCP,8001,scada_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-2,TCP,8001,scada_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,8002,osi_usermon,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-2,TCP,8002,osi_usermon,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-2,TCP,8002,osi_usermon,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-2,TCP,8002,osi_usermon,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,16000,osii_control_adaptor,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-2,TCP,16000,osii_control_adaptor,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BDAC-2,TCP,16000,osii_control_adaptor,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BDAC-2,TCP,16000,osii_control_adaptor,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BDAC-2,TCP,3610,sraidserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BDAC-2,TCP,3610,sraidserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BDAC-2,TCP,3631,sraidserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BDAC-2,TCP,3631,sraidserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BDAC-2,TCP,3641,sraidserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BDAC-2,TCP,3641,sraidserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA2,OSI-BDAC-2,TCP,8003,osi_agent (MCC/PROD),TPCMCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA1,OSI-BDAC-2,TCP,8003,osi_agent (MCC/PROD),TPCMCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),FAIL,BLOCKED
+BDAC2,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),FAIL,BLOCKED
+ALL MCC WKS,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BDAC-2,TCP,8004,osi_agent ( BCC/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA2,OSI-BDAC-2,TCP,8005,osi_agent ( XFER/PROD),TPCMCCSCADA2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCSCADA1,OSI-BDAC-2,TCP,8005,osi_agent ( XFER/PROD),TPCMCCSCADA1 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCWEB2,OSI-BDAC-2,TCP,8006,osi_agent ( BVOYSYNC/PROD),TPCBCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCBCCWEB1,OSI-BDAC-2,TCP,8006,osi_agent ( BVOYSYNC/PROD),TPCBCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB2,OSI-BDAC-2,TCP,8008,osi_agent ( BCORP/PROD),TPCMCCWEB2 not found in servers.csv,SERVER_NOT_FOUND
+TPCMCCWEB1,OSI-BDAC-2,TCP,8008,osi_agent ( BCORP/PROD),TPCMCCWEB1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-BDAC-2,UDP,123,NTP,ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+BDAC1,OSI-BDAC-2,UDP,123,NTP,FAIL,BLOCKED
+BDAC2,OSI-BDAC-2,UDP,123,NTP,FAIL,BLOCKED
+ALL MCC WKS,OSI-BDAC-2,UDP,123,NTP,ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BDAC-2,UDP,123,NTP,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BDAC-2,UDP,123,NTP,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BDAC-2,UDP,123,NTP,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BDAC-2,UDP,123,NTP,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-BDAC-2,UDP,161,snmp,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-1,TCP,3522,objserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-1,TCP,3523,objserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-1,TCP,3524,objserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,3525,objserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,3543,objserver (failovermon),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,3611,sraidserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-1,TCP,3611,sraidserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,3631,sraidserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,3631,sraidserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,8004,osi_agent (BCC/PROD),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-1,TCP,8004,osi_agent (BCC/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-1,TCP,8004,osi_agent (BCC/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-1,TCP,8005,osi_agent ( XFER/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-BHIST-1,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-BHIST-1,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,UDP,161,snmp,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-1,UDP,161,snmp,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-1,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-1,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,9042,hsh_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-1,TCP,9042,hsh_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST2,OSI-BHIST-1,TCP,7000,Cassandra Gossip,OSI-BHIST2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-1,TCP,7000,Cassandra Gossip,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,7000,Cassandra Gossip,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,7000,Cassandra Gossip,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-BHIST-1,TCP,11001,Hive ODBC,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-BHIST-1,TCP,11001,Hive ODBC,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-1,TCP,27011,mongod (local),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-1,TCP,27011,mongod (local),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,27012,mongod (global),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,27012,mongod (global),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,27030,mongod (HSHmongo),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,27030,mongod (HSHmongo),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,27020,mongod(EpilogPro),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,27020,mongod(EpilogPro),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,27090,mongod(ReportStudio),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,27090,mongod(ReportStudio),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-1,TCP,27091,mongod(ReportStudioFS),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-1,TCP,27091,mongod(ReportStudioFS),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-BHIST-1,TCP,443,nginx,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-BHIST-1,TCP,443,nginx,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-2,TCP,3522,objserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-2,TCP,3523,objserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,TCP,3524,objserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,TCP,3525,objserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,TCP,3543,objserver (failovermon),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,TCP,3611,sraidserver,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,TCP,3611,sraidserver,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,3631,sraidserver,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,3631,sraidserver,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,TCP,8004,osi_agent (BCC/PROD),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-2,TCP,8004,osi_agent (BCC/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-2,TCP,8004,osi_agent (BCC/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-2,TCP,8005,osi_agent ( XFER/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-BHIST-2,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-BHIST-2,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,UDP,161,snmp,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,UDP,161,snmp,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BHIST-2,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BHIST-2,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,TCP,9042,hsh_server,OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,TCP,9042,hsh_server,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST2,OSI-BHIST-2,TCP,7000,Cassandra Gossip,OSI-BHIST2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,TCP,7000,Cassandra Gossip,OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,7000,Cassandra Gossip,OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,7000,Cassandra Gossip,OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-BHIST-2,TCP,11001,Hive ODBC,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-BHIST-2,TCP,11001,Hive ODBC,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-2,OSI-BHIST-2,TCP,27011,mongod (local),OSI-BHIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BHIST-1,OSI-BHIST-2,TCP,27011,mongod (local),OSI-BHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,27012,mongod (global),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,27012,mongod (global),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,27030,mongod (HSHmongo),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,27030,mongod (HSHmongo),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,27020,mongod(EpilogPro),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,27020,mongod(EpilogPro),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,27090,mongod(ReportStudio),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,27090,mongod(ReportStudio),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-2,OSI-BHIST-2,TCP,27091,mongod(ReportStudioFS),OSI-HIST-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-HIST-1,OSI-BHIST-2,TCP,27091,mongod(ReportStudioFS),OSI-HIST-1 not found in servers.csv,SERVER_NOT_FOUND
+BCC WKS,OSI-BHIST-2,TCP,443,nginx,BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC,OSI-BHIST-2,TCP,443,nginx,ALL MCC not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-1,TCP,3526,scada_objserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-WEB-1,TCP,3528,scada_objserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-WEB-1,TCP,3540,objserver (failovermon),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-1,TCP,8000,alarm_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-1,TCP,8001,scada_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-1,TCP,8002,osi_usermon,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-1,TCP,16000,osii_control_adaptor,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-WEB-1,TCP,3610,sraidserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,3631,sraidserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,3631,sraidserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-WEB-1,TCP,3641,sraidserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-WEB-1,TCP,3641,sraidserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-WEB-1,TCP,8006,osi_agent (VOYSYNC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-WEB-1,TCP,8006,osi_agent (VOYSYNC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-WEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-WEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-WEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,8012,osi_agent ( XFER/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,8012,osi_agent ( XFER/PROD),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-WEB-1,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-WEB-1,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-WEB-1,TCP,443,nginx,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB2,OSI-WEB-1,TCP,27011,mongod (local),OSI-WEB2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-1,TCP,27011,mongod (local),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,27012,mongod (global),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,27012,mongod (global),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,27023,mongod (EITK),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,27023,mongod (EITK),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-1,TCP,27024,mongod(EITK_FS),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-1,TCP,27024,mongod(EITK_FS),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-2,TCP,3526,scada_objserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-WEB-2,TCP,3528,scada_objserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-2,TCP,3540,objserver (failovermon),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-2,TCP,8000,alarm_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-2,TCP,8001,scada_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-2,TCP,8002,osi_usermon,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-WEB-2,TCP,16000,osii_control_adaptor,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-2,TCP,3610,sraidserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,3631,sraidserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,3631,sraidserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-WEB-2,TCP,3641,sraidserver,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-WEB-2,TCP,3641,sraidserver,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-WEB-2,TCP,8006,osi_agent (VOYSYNC/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-WEB-2,TCP,8006,osi_agent (VOYSYNC/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-WEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-WEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,8012,osi_agent ( XFER/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,8012,osi_agent ( XFER/PROD),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-WEB-2,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-WEB-2,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-WEB-2,TCP,443,nginx,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB2,OSI-WEB-2,TCP,27011,mongod (local),OSI-WEB2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-WEB-2,TCP,27011,mongod (local),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,27012,mongod (global),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,27012,mongod (global),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,27023,mongod (EITK),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,27023,mongod (EITK),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-WEB-2,TCP,27024,mongod(EITK_FS),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-WEB-2,TCP,27024,mongod(EITK_FS),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BWEB-1,TCP,3526,scada_objserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-1,TCP,3528,scada_objserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-1,TCP,3540,objserver (failovermon),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-1,TCP,8000,alarm_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-1,TCP,8001,scada_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-1,TCP,8002,osi_usermon,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-1,TCP,16000,osii_control_adaptor,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-1,TCP,3610,sraidserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,3631,sraidserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,3631,sraidserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BWEB-1,TCP,3641,sraidserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BWEB-1,TCP,3641,sraidserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BWEB-1,TCP,8006,osi_agent (BVOYSYNC/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BWEB-1,TCP,8006,osi_agent (BVOYSYNC/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BWEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BWEB-1,TCP,8008,osi_agent ( BCORP/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,8007,osi_agent ( CORP/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,8012,osi_agent ( XFER/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,8012,osi_agent ( XFER/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-BWEB-1,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-BWEB-1,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-BWEB-1,TCP,443,nginx,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-1,TCP,27011,mongod (local),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BWEB-1,TCP,27011,mongod (local),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,27012,mongod (global),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,27012,mongod (global),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,27023,mongod (EITK),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,27023,mongod (EITK),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-1,TCP,27024,mongod(EITK_FS),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-1,TCP,27024,mongod(EITK_FS),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BWEB-2,TCP,3526,scada_objserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-2,TCP,3528,scada_objserver,OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BWEB-2,TCP,3540,objserver (failovermon),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-2,TCP,8000,alarm_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-2,TCP,8001,scada_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-2,TCP,8002,osi_usermon,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-BWEB-2,TCP,16000,osii_control_adaptor,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BWEB-2,TCP,3610,sraidserver,OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,3631,sraidserver,OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,3631,sraidserver,OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BWEB-2,TCP,3641,sraidserver,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BWEB-2,TCP,3641,sraidserver,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BWEB-2,TCP,8006,osi_agent (BVOYSYNC/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BWEB-2,TCP,8006,osi_agent (BVOYSYNC/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BWEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BWEB-2,TCP,8008,osi_agent ( BCORP/PROD),OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,8007,osi_agent ( CORP/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,8012,osi_agent ( XFER/PROD),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,8012,osi_agent ( XFER/PROD),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-BWEB-2,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-BWEB-2,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-BWEB-2,TCP,443,nginx,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-BWEB-2,TCP,27011,mongod (local),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-BWEB-2,TCP,27011,mongod (local),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,27012,mongod (global),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,27012,mongod (global),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,27023,mongod (EITK),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,27023,mongod (EITK),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-BWEB-2,TCP,27024,mongod(EITK_FS),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-1,OSI-BWEB-2,TCP,27024,mongod(EITK_FS),OSI-WEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,TCP,3522,scada_objserver,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,TCP,3523,scada_objserver,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,TCP,8000,alarm_server,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,TCP,8000,alarm_server,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,TCP,8000,alarm_server,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,TCP,8001,scada_server,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,TCP,8001,scada_server,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,TCP,8001,scada_server,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,TCP,8002,osi_usermon,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,TCP,8002,osi_usermon,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,TCP,8002,osi_usermon,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,TCP,16000,osii_control_adaptor,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,TCP,16000,osii_control_adaptor,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,TCP,16000,osii_control_adaptor,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,TCP,3641,sraidserver,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-QDAC-1,TCP,8009,osi_agent (QAS/QAS),ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC WKS,OSI-QDAC-1,TCP,8009,osi_agent (QAS/QAS),ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,TCP,8010,osi_agent ( QVOYSYNC/QAS),OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL QAS WKS,OSI-QDAC-1,UDP,123,NTP,ALL QAS WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,UDP,123,NTP,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,UDP,123,NTP,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,UDP,123,NTP,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL QAS WKS,OSI-QDAC-1,UDP,161,snmp,ALL QAS WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QDAC-1,UDP,161,snmp,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QDAC-1,UDP,161,snmp,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QDAC-1,UDP,161,snmp,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,3522,scada_objserver,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QHIST-1,TCP,3523,scada_objserver,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QHIST-1,TCP,8009,osi_agent (QAS/QAS),OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL QAS WKS,OSI-QHIST-1,UDP,161,snmp,ALL QAS WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,UDP,161,snmp,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QHIST-1,OSI-QHIST-1,UDP,161,snmp,OSI-QHIST-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QHIST-1,UDP,161,snmp,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27011,mongod (local),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27012,mongod (global),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27030,mongod (HSHmongo),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27020,mongod(EpilogPro),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27090,mongod(ReportStudio),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27091,mongod(ReportStudioFS),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27021,mongod(MC),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,27022,mongod(MC_FS),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL BCC WKS,OSI-QHIST-1,TCP,443,nginx,ALL BCC WKS not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC WKS,OSI-QHIST-1,TCP,443,nginx,ALL MCC WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-QHIST-1,TCP,443,nginx,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-QHIST-1,TCP,443,nginx,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-QHIST-1,TCP,443,nginx,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-QHIST-1,TCP,443,nginx,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QHIST-1,TCP,443,nginx,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QWEB-1,TCP,3524,scada_objserver,OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-QWEB-1,TCP,8000,alarm_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-QWEB-1,TCP,8001,scada_server,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-QWEB-1,TCP,8002,osi_usermon,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+ALL CORP SERVERS,OSI-QWEB-1,TCP,16000,osii_control_adaptor,ALL CORP SERVERS not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QWEB-1,TCP,3641,sraidserver,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,OSI-QWEB-1,TCP,8010,osi_agent (QVOYSYNC/PROD),OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-2,OSI-QWEB-1,TCP,8011,osi_agent ( QCORP/QAS),OSI-BWEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BWEB-1,OSI-QWEB-1,TCP,8011,osi_agent ( QCORP/QAS),OSI-BWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-WEB-2,OSI-QWEB-1,TCP,8011,osi_agent ( QCORP/QAS),OSI-WEB-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-QWEB-1,TCP,8011,osi_agent ( QCORP/QAS),OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-QWEB-1,TCP,8011,osi_agent ( QCORP/QAS),OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK2,OSI-QWEB-1,UDP,123,NTP,CLOCK2 not found in servers.csv,SERVER_NOT_FOUND
+CLOCK1,OSI-QWEB-1,UDP,123,NTP,CLOCK1 not found in servers.csv,SERVER_NOT_FOUND
+ALL MCC AND BCC SERVERS AND WKS,OSI-QWEB-1,TCP,443,nginx,ALL MCC AND BCC SERVERS AND WKS not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QWEB-1,TCP,27011,mongod (local),OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QWEB-1,TCP,27012,mongod (global),OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QWEB-1,TCP,27023,mongod (EITK),OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QWEB-1,OSI-QWEB-1,TCP,27024,mongod(EITK_FS),OSI-QWEB-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-OP-WKS-1,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-OP-WKS-2,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-OP-WKS-3,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-EG-WKS-1,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-QAS-WKS-1,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,OSI-BOP-WKS-1,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-OP-WKS-1,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-OP-WKS-2,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-OP-WKS-3,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-EG-WKS-1,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-QAS-WKS-1,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,OSI-BOP-WKS-1,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-OP-WKS-1,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-OP-WKS-2,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-OP-WKS-3,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-EG-WKS-1,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-QAS-WKS-1,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,OSI-BOP-WKS-1,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-OP-WKS-1,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-OP-WKS-2,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-OP-WKS-3,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-EG-WKS-1,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-QAS-WKS-1,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,OSI-BOP-WKS-1,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,ALL BWKS,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,ALL BWKS,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,ALL BWKS,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,ALL BWKS,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-QDAC-1,ALL QAS WKS,UDP,161,snmp,OSI-QDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-2,ALL QAS WKS,UDP,161,snmp,OSI-BDAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-BDAC-1,ALL QAS WKS,UDP,161,snmp,OSI-BDAC-1 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-2,ALL QAS WKS,UDP,161,snmp,OSI-DAC-2 not found in servers.csv,SERVER_NOT_FOUND
+OSI-DAC-1,ALL QAS WKS,UDP,161,snmp,OSI-DAC-1 not found in servers.csv,SERVER_NOT_FOUND

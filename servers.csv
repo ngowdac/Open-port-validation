@@ -1,0 +1,5 @@
+node_name,ip,username,password,target_user,root_pass,os
+DAC1,10.2.252.201,coe_adm,AdminAdmin@123!,osiserv_act,AdminAdmin@123!,linux
+DAC2,10.2.252.202,coe_adm,AdminAdmin@123!,osiserv_act,AdminAdmin@123!,linux
+BDAC1,10.2.252.213,coe_adm,AdminAdmin@123!,osiserv_act,AdminAdmin@123!,linux
+BDAC2,10.2.252.214,coe_adm,AdminAdmin@123!,osiserv_act,AdminAdmin@123!,linux
